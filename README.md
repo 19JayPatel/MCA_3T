@@ -63,16 +63,17 @@ GO
 ### 2. Create the employee table
 
 ```sql
-CREATE TABLE [dbo].[Emp_tbl]
-(
-    [Id] INT NOT NULL PRIMARY KEY IDENTITY, 
-    [Name] NVARCHAR(MAX) NOT NULL, 
-    [Email] NVARCHAR(MAX) NOT NULL, 
-    [Gender] NVARCHAR(MAX) NOT NULL, 
-    [City] NVARCHAR(MAX) NOT NULL, 
-    [Mobile] NVARCHAR(MAX) NOT NULL, 
-    [Image] NVARCHAR(MAX) NOT NULL
-)
+CREATE TABLE [dbo].[Emp_tbl] (
+    [Id]       INT            IDENTITY (1, 1) NOT NULL,
+    [Name]     NVARCHAR (MAX) NOT NULL,
+    [Email]    NVARCHAR (MAX) NOT NULL,
+    [Password] NVARCHAR (MAX) NULL,
+    [Gender]   NVARCHAR (MAX) NOT NULL,
+    [City]     NVARCHAR (MAX) NOT NULL,
+    [Mobile]   NVARCHAR (MAX) NOT NULL,
+    [Image]    NVARCHAR (MAX) NOT NULL,
+    PRIMARY KEY CLUSTERED ([Id] ASC)
+);
 GO
 ```
 

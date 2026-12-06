@@ -52,6 +52,7 @@ namespace MCA_3T
         {
             txtnm.Text = "";
             txteml.Text = "";
+            txtPassword.Text = "";
             txtmbl.Text = "";
             drpct.SelectedIndex = 0;
             rdgen.Checked = false;
@@ -101,14 +102,14 @@ namespace MCA_3T
                 imageupload();
                 emp = new Signup_form_BL();
                 emp.getcon();
-                emp.insert(txtnm.Text, txteml.Text, gender, drpct.SelectedValue, txtmbl.Text, fnm);
+                emp.insert(txtnm.Text, txteml.Text, txtPassword.Text, gender, drpct.SelectedValue, txtmbl.Text, fnm);
                 clear();
                 fillgrid();
             }
             else
             {
                 startcon();
-                emp.update(Convert.ToInt32(ViewState["Id"]), txtnm.Text, txteml.Text, gender, drpct.SelectedValue, txtmbl.Text);
+                emp.update(Convert.ToInt32(ViewState["Id"]), txtnm.Text, txteml.Text, txtPassword.Text, gender, drpct.SelectedValue, txtmbl.Text);
                 clear();
                 fillgrid();
                 Button1.Text = "Save";

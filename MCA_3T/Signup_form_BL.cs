@@ -25,9 +25,9 @@ namespace MCA_3T
             return con;
         }
 
-        public void insert(string nm, string eml, string gen, string ct, string mbl, string img)
+        public void insert(string nm, string eml, string pwd, string gen, string ct, string mbl, string img)
         {
-            cmd = new SqlCommand("INSERT INTO Emp_tbl(Name,Email,Gender,City,Mobile,Image) values('" + nm + "','" + eml + "','" + gen + "','" + ct + "','" + mbl + "','" + img + "')", con);
+            cmd = new SqlCommand("INSERT INTO Emp_tbl(Name,Email,Password,Gender,City,Mobile,Image) values('" + nm + "','" + eml + "','" + pwd + "','" + gen + "','" + ct + "','" + mbl + "','" + img + "')", con);
             cmd.ExecuteNonQuery();
         }
 
@@ -47,9 +47,9 @@ namespace MCA_3T
             return ds;
         }
 
-        public void update(int Id, string nm, string eml, string gen, string ct, string mbl)
+        public void update(int Id, string nm, string eml, string pwd, string gen, string ct, string mbl)
         {
-            cmd = new SqlCommand("UPDATE Emp_tbl SET Name='" + nm + "',Email='" + eml + "',Gender='" + gen + "',City='" + ct + "',Mobile='" + mbl + "' WHERE Id=" + Id, con);
+            cmd = new SqlCommand("UPDATE Emp_tbl SET Name='" + nm + "',Email='" + eml + "',Password='" + pwd + "',Gender='" + gen + "',City='" + ct + "',Mobile='" + mbl + "' WHERE Id=" + Id, con);
             cmd.ExecuteNonQuery();
         }
 

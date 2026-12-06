@@ -587,6 +587,19 @@
                     </div>
 
                     <div class="form-group">
+                        <label class="field-label" for="txtPassword">
+                            Password <span class="required">*</span>
+                        </label>
+
+                        <asp:TextBox ID="txtPassword" runat="server"
+                            CssClass="input-field"
+                            TextMode="Password"
+                            placeholder="Enter password"
+                            MaxLength="100">
+                        </asp:TextBox>
+                    </div>
+
+                    <div class="form-group">
                         <span class="field-label">Gender</span>
                         <div class="gender-options">
                             <asp:RadioButton ID="rdgen" runat="server"

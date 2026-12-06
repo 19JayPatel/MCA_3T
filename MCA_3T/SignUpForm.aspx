@@ -593,7 +593,7 @@
 
                         <asp:TextBox ID="txtPassword" runat="server"
                             CssClass="input-field"
-                            TextMode="Password"
+                            TextMode="SingleLine"
                             placeholder="Enter password"
                             MaxLength="100">
                         </asp:TextBox>

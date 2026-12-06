@@ -60,15 +60,16 @@ namespace MCA_3T
         }
 
         //Paring
-
         void filltext()
         {
             ds = emp.selectbyID(Convert.ToInt32(ViewState["Id"]));
             //It will return DS
-            //Paring
 
             txtnm.Text = ds.Tables[0].Rows[0]["Name"].ToString();
             txteml.Text = ds.Tables[0].Rows[0]["Email"].ToString();
+
+            txtPassword.Text = ds.Tables[0].Rows[0]["Password"].ToString();
+
             drpct.SelectedValue = ds.Tables[0].Rows[0]["City"].ToString();
             txtmbl.Text = ds.Tables[0].Rows[0]["Mobile"].ToString();
 
@@ -97,7 +98,7 @@ namespace MCA_3T
                 gender = "Female";
             }
 
-            if (Button1.Text == "Save Employee")
+            if (Button1.Text == "Save Employee Details")
             {
                 imageupload();
                 emp = new Signup_form_BL();
@@ -112,7 +113,7 @@ namespace MCA_3T
                 emp.update(Convert.ToInt32(ViewState["Id"]), txtnm.Text, txteml.Text, txtPassword.Text, gender, drpct.SelectedValue, txtmbl.Text);
                 clear();
                 fillgrid();
-                Button1.Text = "Save";
+                Button1.Text = "Save Employee Details";
 
                 //Update code
             }

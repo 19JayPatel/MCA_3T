@@ -47,6 +47,17 @@ namespace MCA_3T
             return ds;
         }
 
+        public int login(string eml, string pwd)
+        {
+            cmd = new SqlCommand(
+                "SELECT COUNT(*) FROM Emp_tbl WHERE Email='" +
+                eml + "' AND Password='" + pwd + "'", con);
+
+            int i = Convert.ToInt32(cmd.ExecuteScalar());
+
+            return i;
+        }
+
         public void update(int Id, string nm, string eml, string pwd, string gen, string ct, string mbl)
         {
             cmd = new SqlCommand("UPDATE Emp_tbl SET Name='" + nm + "',Email='" + eml + "',Password='" + pwd + "',Gender='" + gen + "',City='" + ct + "',Mobile='" + mbl + "' WHERE Id=" + Id, con);

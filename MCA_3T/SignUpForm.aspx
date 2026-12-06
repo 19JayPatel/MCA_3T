@@ -3,7 +3,7 @@
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
-    <title>Employee Registration | HR Portal</title>
+    <title>Employee Registration</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
@@ -654,6 +654,21 @@
                         Text="Save Employee Details"
                         CssClass="save-button" OnClick="Button1_Click" />
                 </div>
+
+                <br />
+
+                <center>
+
+                    <asp:Label ID="lblLogin" runat="server"
+                        Text="Already have an account? ">
+                    </asp:Label>
+
+                    <asp:HyperLink ID="lnkLogin" runat="server"
+                        NavigateUrl="~/LoginForm.aspx"
+                        Text="Login Here">
+                    </asp:HyperLink>
+
+                </center>
 
             </div>
 

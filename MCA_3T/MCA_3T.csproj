@@ -71,11 +71,19 @@
     <Content Include="App_Data\Employee_db_log.ldf">
       <DependentUpon>Employee_db.mdf</DependentUpon>
     </Content>
+    <Content Include="Dashboard.aspx" />
     <Content Include="LoginForm.aspx" />
     <Content Include="SignUpForm.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
     <Compile Include="LoginForm.aspx.cs">
       <DependentUpon>LoginForm.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>

@@ -278,6 +278,31 @@
             color: #94a3b8;
         }
 
+        .grid-heading {
+            margin-top: 38px;
+            text-align: left;
+        }
+
+            .grid-heading h2 {
+                margin-bottom: 6px;
+                color: #172554;
+                font-size: 19px;
+                font-weight: 700;
+                line-height: 1.4;
+            }
+
+            .grid-heading p {
+                color: #8490a4;
+                font-size: 13px;
+                line-height: 1.6;
+            }
+
+        .employee-grid-wrap {
+            margin-top: 16px;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
         @media (max-width: 768px) {
             body {
                 padding: 30px 18px;
@@ -401,7 +426,7 @@
 ============================== */
         #GridView1 {
             width: 100%;
-            margin-top: 35px;
+            margin-top: 0;
             border: 1px solid #e2e8f0;
             border-collapse: separate;
             border-spacing: 0;
@@ -416,7 +441,7 @@
 
             /* Table header */
             #GridView1 th {
-                padding: 15px 16px;
+                padding: 15px 14px;
                 background: linear-gradient(135deg, #2563eb, #4f46e5);
                 color: #ffffff;
                 font-size: 12px;
@@ -428,7 +453,7 @@
 
             /* Table cells */
             #GridView1 td {
-                padding: 14px 16px;
+                padding: 14px 14px;
                 border-bottom: 1px solid #edf0f6;
                 text-align: left;
                 vertical-align: middle;
@@ -531,7 +556,7 @@
 
         @media (max-width: 480px) {
             #GridView1 {
-                margin-top: 25px;
+                margin-top: 0;
                 font-size: 11px;
             }
 
@@ -672,7 +697,13 @@
 
             </div>
 
-            <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" OnRowCommand="GridView1_RowCommand">
+            <div class="grid-heading">
+                <h2>Employee Directory</h2>
+                <p>View, edit or remove registered employee records.</p>
+            </div>
+
+            <div class="employee-grid-wrap">
+                <asp:GridView ID="GridView1" runat="server" AutoGenerateColumns="False" OnRowCommand="GridView1_RowCommand">
                 <Columns>
                     <asp:TemplateField HeaderText="Id">
                         <ItemTemplate>
@@ -721,6 +752,7 @@
                     </asp:TemplateField>
                 </Columns>
             </asp:GridView>
+            </div>
 
 
             <div class="footer-text">

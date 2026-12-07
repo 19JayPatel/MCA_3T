@@ -67,6 +67,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Content\portal.css" />
     <Content Include="App_Data\Employee_db.mdf" />
     <Content Include="App_Data\Employee_db_log.ldf">
       <DependentUpon>Employee_db.mdf</DependentUpon>

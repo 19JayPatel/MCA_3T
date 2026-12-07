@@ -74,6 +74,49 @@
     <Content Include="Dashboard.aspx" />
     <Content Include="LoginForm.aspx" />
     <Content Include="SignUpForm.aspx" />
+    <Content Include="User\Add_Categories.aspx" />
+    <Content Include="User\Add_Product.aspx" />
+    <Content Include="User\CompanyImages\Apple-Logo.png" />
+    <Content Include="User\CompanyImages\Google-Logo.png" />
+    <Content Include="User\CompanyImages\Motorola-Logo.png" />
+    <Content Include="User\CompanyImages\OnePlus-Logo.png" />
+    <Content Include="User\CompanyImages\OPPO-Logo.png" />
+    <Content Include="User\CompanyImages\POCO-Logo.png" />
+    <Content Include="User\CompanyImages\Samsung-Logo.png" />
+    <Content Include="User\CompanyImages\Vivo-Logo.png" />
+    <Content Include="User\CompanyImages\Xiaomi-logo.png" />
+    <Content Include="User\ProductImages\Apple-iPhone-13-Pink-3.png" />
+    <Content Include="User\ProductImages\Apple1.png" />
+    <Content Include="User\ProductImages\Apple2.png" />
+    <Content Include="User\ProductImages\Googlepixel10.png" />
+    <Content Include="User\ProductImages\Googlepixel11.png" />
+    <Content Include="User\ProductImages\Googlepixel11pro.png" />
+    <Content Include="User\ProductImages\Googlepixel11profold.png" />
+    <Content Include="User\ProductImages\Googlepixel11proXL.png" />
+    <Content Include="User\ProductImages\images.png" />
+    <Content Include="User\ProductImages\in-galaxy-s26-ultra.png" />
+    <Content Include="User\ProductImages\iphone_15_pink_1_1.png" />
+    <Content Include="User\ProductImages\Motorola Razr Fold.png" />
+    <Content Include="User\ProductImages\Motorolaedge70propluse.png" />
+    <Content Include="User\ProductImages\MotorolaRazr70ultra5g.png" />
+    <Content Include="User\ProductImages\OnePlus13s5G.png" />
+    <Content Include="User\ProductImages\OnePlus15.png" />
+    <Content Include="User\ProductImages\OnePlus15R.png" />
+    <Content Include="User\ProductImages\OPPOfindx10.png" />
+    <Content Include="User\ProductImages\OPPOfindx10promax.png" />
+    <Content Include="User\ProductImages\OPPOfindx9.png" />
+    <Content Include="User\ProductImages\POCOf8.png" />
+    <Content Include="User\ProductImages\POCOf9pro.png" />
+    <Content Include="User\ProductImages\POCOf9ultra.png" />
+    <Content Include="User\ProductImages\Samsung1.png" />
+    <Content Include="User\ProductImages\vivov80.png" />
+    <Content Include="User\ProductImages\vivox500pro.png" />
+    <Content Include="User\ProductImages\vivox500promax.png" />
+    <Content Include="User\ProductImages\vivoxfold6.png" />
+    <Content Include="User\ProductImages\xiaomi-17t-front-back-1.png" />
+    <Content Include="User\ProductImages\xiaomi-17t-front-back-2.png" />
+    <Content Include="User\ProductImages\xiaomi-18.png" />
+    <Content Include="User\ProductImages\xiaomi-18T.png" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -100,6 +143,22 @@
       <DependentUpon>SignUpForm.aspx</DependentUpon>
     </Compile>
     <Compile Include="Signup_form_BL.cs" />
+    <Compile Include="User\Add_Categories.aspx.cs">
+      <DependentUpon>Add_Categories.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Add_Categories.aspx.designer.cs">
+      <DependentUpon>Add_Categories.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Add_Product.aspx.cs">
+      <DependentUpon>Add_Product.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Add_Product.aspx.designer.cs">
+      <DependentUpon>Add_Product.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="User\Company_BL.cs" />
+    <Compile Include="User\Product_BL.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

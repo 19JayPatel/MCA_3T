@@ -48,17 +48,23 @@ namespace MCA_3T.User
             txtMobile.Text = "";
         }
 
+
         protected void btnSave_Click(object sender, EventArgs e)
         {
-            if (btnSave.Text == "Save")
+            if (btnSave.Text == "Save Company")
             {
                 imageupload();
+
                 companey = new Company_BL();
                 companey.getcon();
-                companey.insert(txtName.Text, txtAddress.Text, txtEmail.Text, txtMobile.Text, fnm);
+
+                companey.insert(txtName.Text, txtEmail.Text, txtAddress.Text, txtMobile.Text, fnm);
+
+                lblMsg.Text = "Company Added Successfully!";
                 clear();
             }
         }
+
 
     }
 }

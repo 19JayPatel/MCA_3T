@@ -23,10 +23,9 @@ namespace MCA_3T.User
             con.Open();
             return con;
         }
-
-        public void insert(string pro_name, string pro_code, string pro_price, string pro_weight, string pro_color, string pro_descr, string pro_image)
+        public void insert(int comp_id, string pro_name, string pro_code, string pro_price, string pro_weight, string pro_color, string pro_descr, string pro_image)
         {
-            cmd = new SqlCommand("INSERT INTO product_table(pro_name, pro_code, pro_price, pro_weight, pro_color, pro_descr, pro_image) values('" + pro_name + "','" + pro_code + "','" + pro_price + "','" + pro_weight + "','" + pro_color + "','" + pro_descr + "','" + pro_image + "')", con);
+            cmd = new SqlCommand("INSERT INTO product_table(comp_id, pro_name, pro_code, pro_price, [pro_weight ], [pro_color ], [pro_descr ], pro_image) values(" + comp_id + ",'" + pro_name + "','" + pro_code + "','" + pro_price + "','" + pro_weight + "','" + pro_color + "','" + pro_descr + "','" + pro_image + "')", con);
             cmd.ExecuteNonQuery();
         }
 

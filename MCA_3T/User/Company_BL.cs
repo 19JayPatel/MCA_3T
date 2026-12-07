@@ -30,5 +30,12 @@ namespace MCA_3T.User
             cmd.ExecuteNonQuery();
         }
 
+        public DataSet select()
+        {
+            da = new SqlDataAdapter("SELECT [com_id ], com_name FROM company_table", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            return ds;
+        }
     }
 }

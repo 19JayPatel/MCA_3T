@@ -37,5 +37,15 @@ namespace MCA_3T.User
             da.Fill(ds);
             return ds;
         }
+
+
+        public DataSet selectall()
+        {
+            da = new SqlDataAdapter("SELECT * FROM company_table", con);
+            ds = new DataSet();
+            da.Fill(ds);
+            return ds;
+        }
+
     }
 }

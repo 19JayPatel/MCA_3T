@@ -13,7 +13,9 @@
 
             Select Company:
            
-            <asp:DropDownList ID="ddlCompany" runat="server"></asp:DropDownList>
+            <asp:DropDownList ID="ddlCompany" runat="server">
+                <asp:ListItem></asp:ListItem>
+            </asp:DropDownList>
             <br />
             <br />
 

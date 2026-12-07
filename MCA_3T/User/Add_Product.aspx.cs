@@ -1,7 +1,10 @@
 ﻿using System;
 using System.Data;
+using System.Data.SqlClient;
+using System.Drawing;
 using System.IO;
 using System.Web.UI;
+using System.Web.UI.WebControls;
 
 namespace MCA_3T.User
 {
@@ -11,15 +14,13 @@ namespace MCA_3T.User
         Company_BL company;
         string path, fnm;
         DataSet ds;
+        SqlConnection con;
+        SqlDataAdapter da;
 
         protected void Page_Load(object sender, EventArgs e)
         {
             startcon();
-
-            if (!IsPostBack)
-            {
-                fillcompany();
-            }
+            fillcompany();
         }
 
         void startcon()
@@ -31,12 +32,25 @@ namespace MCA_3T.User
         void fillcompany()
         {
             company = new Company_BL();
-            company.getcon();
+            con = company.getcon();
 
-            ddlCompany.DataSource = company.select();
-            ddlCompany.DataTextField = "com_name";
-            ddlCompany.DataValueField = "com_id ";
-            ddlCompany.DataBind();
+            da = new SqlDataAdapter("SELECT * FROM company_table", con);
+            ds = new DataSet();
+            da.Fill(ds);
+
+            ddlCompany.Items.Clear();
+
+            // First item at index 0
+            ddlCompany.Items.Add(new ListItem("SELECT Brand", "0"));
+
+            // Fill dropdown dynamically
+            for (int i = 0; i < ds.Tables[0].Rows.Count; i++)
+            {
+                ddlCompany.Items.Add(new ListItem(
+                    ds.Tables[0].Rows[i]["com_name"].ToString(),
+                    ds.Tables[0].Rows[i]["com_id "].ToString()
+                ));
+            }
         }
 
         void clear()

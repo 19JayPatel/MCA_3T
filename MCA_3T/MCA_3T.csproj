@@ -117,6 +117,7 @@
     <Content Include="User\ProductImages\xiaomi-17t-front-back-2.png" />
     <Content Include="User\ProductImages\xiaomi-18.png" />
     <Content Include="User\ProductImages\xiaomi-18T.png" />
+    <Content Include="User\Show_Categories.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
@@ -159,6 +160,13 @@
     </Compile>
     <Compile Include="User\Company_BL.cs" />
     <Compile Include="User\Product_BL.cs" />
+    <Compile Include="User\Show_Categories.aspx.cs">
+      <DependentUpon>Show_Categories.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="User\Show_Categories.aspx.designer.cs">
+      <DependentUpon>Show_Categories.aspx</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />

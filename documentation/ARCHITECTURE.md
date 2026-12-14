@@ -1,0 +1,2 @@
+# Architecture
+ASP.NET Web Forms .NET Framework 4.7.2. ASPX + designer partial class + code-behind -> Signup_form_BL, Company_BL, Product_BL -> ADO.NET SQL Server. Dashboard and Add_Product also execute direct SQL. Six pages, no tracked master page. Shared Content/portal.css defines portal navigation, cards, forms, company grid and dashboard. CodeDom 2.0.1. Assembly version 1.0.0.0; ComVisible false.

@@ -1,0 +1,2 @@
+# Uploads
+Employee: flpimg, path, fnm, Images/; company: fuImage, ~/User/CompanyImages/; product: fuProductImage, ~/User/ProductImages/. All imageupload() methods use Path.GetExtension, case-sensitive .png/.jpg, original filename and SaveAs(Server.MapPath(fnm)). Product save checks HasFile; employee/company save do not explicitly check. Invalid extension does not stop insert. No size check, unique name, file deletion or employee image replacement identified. No report download implementation identified.

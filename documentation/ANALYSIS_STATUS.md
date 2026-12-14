@@ -1,12 +1,12 @@
 # Analysis status
-Source commit: 6edae6364bef92ced6bcf814665a8b5cf06e77f1
+Original source commit: 6edae6364bef92ced6bcf814665a8b5cf06e77f1
 
-Original tracked files: 82; inspected at backend or structural level: 27; remaining: 55. Inventory complete. Runtime, physical schema and binary report internals unverified.
+32/82 original files inspected at source or structural level. PNG assets inventoried but not visually inspected. Runtime and physical database unverified.
 
-- [ ] `.gitattributes`
-- [ ] `.gitignore`
+- [x] `.gitattributes`
+- [x] `.gitignore`
 - [x] `MCA_3T.sln`
-- [ ] `MCA_3T/Content/portal.css`
+- [x] `MCA_3T/Content/portal.css`
 - [x] `MCA_3T/Dashboard.aspx`
 - [x] `MCA_3T/Dashboard.aspx.cs`
 - [x] `MCA_3T/Dashboard.aspx.designer.cs`
@@ -21,7 +21,7 @@ Original tracked files: 82; inspected at backend or structural level: 27; remain
 - [x] `MCA_3T/LoginForm.aspx.cs`
 - [x] `MCA_3T/LoginForm.aspx.designer.cs`
 - [x] `MCA_3T/MCA_3T.csproj`
-- [ ] `MCA_3T/Properties/AssemblyInfo.cs`
+- [x] `MCA_3T/Properties/AssemblyInfo.cs`
 - [x] `MCA_3T/SignUpForm.aspx`
 - [x] `MCA_3T/SignUpForm.aspx.cs`
 - [x] `MCA_3T/SignUpForm.aspx.designer.cs`
@@ -84,4 +84,4 @@ Original tracked files: 82; inspected at backend or structural level: 27; remain
 - [x] `MCA_3T/Web.Release.config`
 - [x] `MCA_3T/Web.config`
 - [x] `MCA_3T/packages.config`
-- [ ] `README.md`
+- [x] `README.md`

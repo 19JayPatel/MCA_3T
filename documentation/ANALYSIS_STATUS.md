@@ -1,0 +1,87 @@
+# Analysis status
+Source commit: 6edae6364bef92ced6bcf814665a8b5cf06e77f1
+
+Original tracked files: 82; inspected at backend or structural level: 27; remaining: 55. Inventory complete. Runtime, physical schema and binary report internals unverified.
+
+- [ ] `.gitattributes`
+- [ ] `.gitignore`
+- [x] `MCA_3T.sln`
+- [ ] `MCA_3T/Content/portal.css`
+- [x] `MCA_3T/Dashboard.aspx`
+- [x] `MCA_3T/Dashboard.aspx.cs`
+- [x] `MCA_3T/Dashboard.aspx.designer.cs`
+- [ ] `MCA_3T/Images/FranklinClinton-GTAVee.png`
+- [ ] `MCA_3T/Images/FranklinClinton.png`
+- [ ] `MCA_3T/Images/MichaelDeSanta-GTAVee-Portrait.png`
+- [ ] `MCA_3T/Images/Naruto_newshot.png`
+- [ ] `MCA_3T/Images/Screenshot 2026-10-25 224633.png`
+- [ ] `MCA_3T/Images/Space_time_migration.png`
+- [ ] `MCA_3T/Images/TraceyDeSanta-GTAVee.png`
+- [x] `MCA_3T/LoginForm.aspx`
+- [x] `MCA_3T/LoginForm.aspx.cs`
+- [x] `MCA_3T/LoginForm.aspx.designer.cs`
+- [x] `MCA_3T/MCA_3T.csproj`
+- [ ] `MCA_3T/Properties/AssemblyInfo.cs`
+- [x] `MCA_3T/SignUpForm.aspx`
+- [x] `MCA_3T/SignUpForm.aspx.cs`
+- [x] `MCA_3T/SignUpForm.aspx.designer.cs`
+- [x] `MCA_3T/Signup_form_BL.cs`
+- [x] `MCA_3T/User/Add_Categories.aspx`
+- [x] `MCA_3T/User/Add_Categories.aspx.cs`
+- [x] `MCA_3T/User/Add_Categories.aspx.designer.cs`
+- [x] `MCA_3T/User/Add_Product.aspx`
+- [x] `MCA_3T/User/Add_Product.aspx.cs`
+- [x] `MCA_3T/User/Add_Product.aspx.designer.cs`
+- [ ] `MCA_3T/User/CompanyImages/Apple-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/Google-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/Kid_Tsunade.png`
+- [ ] `MCA_3T/User/CompanyImages/Motorola-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/OPPO-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/OnePlus-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/POCO-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/Samsung-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/Vivo-Logo.png`
+- [ ] `MCA_3T/User/CompanyImages/Xiaomi-logo.png`
+- [x] `MCA_3T/User/Company_BL.cs`
+- [ ] `MCA_3T/User/ProductImages/Apple-iPhone-13-Pink-3.png`
+- [ ] `MCA_3T/User/ProductImages/Apple1.png`
+- [ ] `MCA_3T/User/ProductImages/Apple2.png`
+- [ ] `MCA_3T/User/ProductImages/Googlepixel10.png`
+- [ ] `MCA_3T/User/ProductImages/Googlepixel11.png`
+- [ ] `MCA_3T/User/ProductImages/Googlepixel11pro.png`
+- [ ] `MCA_3T/User/ProductImages/Googlepixel11proXL.png`
+- [ ] `MCA_3T/User/ProductImages/Googlepixel11profold.png`
+- [ ] `MCA_3T/User/ProductImages/Motorola Razr Fold.png`
+- [ ] `MCA_3T/User/ProductImages/MotorolaRazr70ultra5g.png`
+- [ ] `MCA_3T/User/ProductImages/Motorolaedge70propluse.png`
+- [ ] `MCA_3T/User/ProductImages/OPPOfindx10.png`
+- [ ] `MCA_3T/User/ProductImages/OPPOfindx10promax.png`
+- [ ] `MCA_3T/User/ProductImages/OPPOfindx9.png`
+- [ ] `MCA_3T/User/ProductImages/OnePlus13s5G.png`
+- [ ] `MCA_3T/User/ProductImages/OnePlus15.png`
+- [ ] `MCA_3T/User/ProductImages/OnePlus15R.png`
+- [ ] `MCA_3T/User/ProductImages/POCOf8.png`
+- [ ] `MCA_3T/User/ProductImages/POCOf9pro.png`
+- [ ] `MCA_3T/User/ProductImages/POCOf9ultra.png`
+- [ ] `MCA_3T/User/ProductImages/Samsung1.png`
+- [ ] `MCA_3T/User/ProductImages/TraceyDeSanta-GTAVee.png`
+- [ ] `MCA_3T/User/ProductImages/images.png`
+- [ ] `MCA_3T/User/ProductImages/in-galaxy-s26-ultra.png`
+- [ ] `MCA_3T/User/ProductImages/iphone_15_pink_1_1.png`
+- [ ] `MCA_3T/User/ProductImages/vivov80.png`
+- [ ] `MCA_3T/User/ProductImages/vivox500pro.png`
+- [ ] `MCA_3T/User/ProductImages/vivox500promax.png`
+- [ ] `MCA_3T/User/ProductImages/vivoxfold6.png`
+- [ ] `MCA_3T/User/ProductImages/xiaomi-17t-front-back-1.png`
+- [ ] `MCA_3T/User/ProductImages/xiaomi-17t-front-back-2.png`
+- [ ] `MCA_3T/User/ProductImages/xiaomi-18.png`
+- [ ] `MCA_3T/User/ProductImages/xiaomi-18T.png`
+- [x] `MCA_3T/User/Product_BL.cs`
+- [x] `MCA_3T/User/Show_Categories.aspx`
+- [x] `MCA_3T/User/Show_Categories.aspx.cs`
+- [x] `MCA_3T/User/Show_Categories.aspx.designer.cs`
+- [x] `MCA_3T/Web.Debug.config`
+- [x] `MCA_3T/Web.Release.config`
+- [x] `MCA_3T/Web.config`
+- [x] `MCA_3T/packages.config`
+- [ ] `README.md`

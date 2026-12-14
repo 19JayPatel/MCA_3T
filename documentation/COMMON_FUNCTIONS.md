@@ -1,0 +1,2 @@
+# Common functions
+getcon(): BL opens and returns SqlConnection; startcon(): page initializes BL; fillgrid(): employee list; filltext(): employee edit; clear(): reset inputs; imageupload(): original filename, extension check and SaveAs; fillcompany(): company dropdown; filldatalist(): company list. Similar names do not imply identical implementations. See exact method declarations and source before changes.
